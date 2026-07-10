@@ -1,0 +1,48 @@
+body{
+    margin: 0;
+}
+
+.heading{
+    color: white;
+    font-size: 1rem;
+}
+
+.image{
+    width: 24px;
+}
+
+.header{
+    background-color: red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    gap: 10px;
+}
+
+.marker{
+    width: 8px;
+    margin-right: 8px;
+}
+
+main.entry{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 60px;
+}
+
+.fuji{
+   height: 100%;
+   width: 100%;
+   object-fit: cover;
+}
+
+.image-container{
+    width: 200px;
+    height: 230px;
+    overflow: hidden;
+    border-radius: 5px;
+    flex-shrink: 0;
+    margin-right: 20px;
+}
